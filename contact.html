@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - PropDesk</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="index.html" class="brand">PropDesk</a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="features.html">Features</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html" class="active">Contact Us</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-outline">Login</a>
+      <a href="signup.html" class="btn btn-primary">Sign up</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">&#9776;</button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>Send us a message and we will reply soon.</p>
+  </div>
+</section>
+
+<section class="container section narrow">
+  <form id="contactForm" class="card form-stack" novalidate>
+    <label>Name<input type="text" name="name" required></label>
+    <label>Email<input type="email" name="email" required></label>
+    <label>Phone<input type="text" name="phone"></label>
+    <label>Message<textarea name="message" rows="5" required></textarea></label>
+    <button type="submit" class="btn btn-primary">Send message</button>
+    <p id="contactMsg" class="form-msg" role="status"></p>
+  </form>
+</section>
+
+<footer class="site-footer">
+  <div class="container"><p>&copy; 2025 PropDesk. All rights reserved.</p></div>
+</footer>
+<script src="js/public.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>
